@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use PepClassFlow, please cite it as below."
+type: software
+title: "PepClassFlow: A Modular Nextflow Workflow for Reproducible Bioactive Peptide Classification"
+version: 1.0.0
+date-released: 2026-04-17
+license: MIT
+repository-code: https://github.com/pranavathiyani/pepclassflow
+keywords:
+  - antifungal peptides
+  - antimicrobial peptides
+  - machine learning
+  - Nextflow DSL2
+  - reproducible workflow
+  - peptide bioactivity prediction
+  - bioinformatics
+
+authors:
+  - family-names: J
+    given-names: Kowsalya
+    affiliation: "Department of Bioinformatics, SASTRA Deemed University, Thanjavur, India"
+    github: https://github.com/JKowsalya06
+
+  - family-names: Gnanasekar
+    given-names: Pranavathiyani
+    affiliation: "Division of Bioinformatics, SASTRA Deemed University, Thanjavur, India"
+    email: pranavathiyani@scbt.sastra.edu
+    orcid: https://orcid.org/0000-0003-4854-8238
+
+

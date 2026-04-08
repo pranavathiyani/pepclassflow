@@ -1,0 +1,17 @@
+work/
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+results/
+data/uniprot_sprot.fasta
+data/uniprot_sprot.fasta.gz
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+mmseqs_tmp/
+mmseqs_cluster*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
