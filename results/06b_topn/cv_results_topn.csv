@@ -1,0 +1,21 @@
+Model,Fold AUC
+Random Forest,0.9455
+Random Forest,0.9592
+Random Forest,0.9515
+Random Forest,0.957
+Random Forest,0.9451
+SVM,0.9424
+SVM,0.9559
+SVM,0.9392
+SVM,0.9483
+SVM,0.9381
+XGBoost,0.9491
+XGBoost,0.9613
+XGBoost,0.9501
+XGBoost,0.9576
+XGBoost,0.949
+Logistic Regression,0.9024
+Logistic Regression,0.916
+Logistic Regression,0.9039
+Logistic Regression,0.9165
+Logistic Regression,0.9021

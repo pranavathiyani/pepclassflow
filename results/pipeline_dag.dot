@@ -1,0 +1,183 @@
+digraph "pipeline_dag" {
+rankdir=TB;
+v0 [shape=point,label="",fixedsize=true,width=0.1,xlabel="Channel.fromPath"];
+v1 [label="PREPROCESS"];
+v0 -> v1 [label="fasta"];
+
+v1 [label="PREPROCESS"];
+v3 [label="GENERATE_NEGATIVE"];
+v1 -> v3;
+
+v1 [label="PREPROCESS"];
+v14 [label="GENERATE_REPORT"];
+v1 -> v14;
+
+v2 [label="FETCH_SWISSPROT"];
+v3 [label="GENERATE_NEGATIVE"];
+v2 -> v3;
+
+v3 [label="GENERATE_NEGATIVE"];
+v4 [label="EXTRACT_FEATURES"];
+v3 -> v4;
+
+v3 [label="GENERATE_NEGATIVE"];
+v14 [label="GENERATE_REPORT"];
+v3 -> v14;
+
+v1 [label="PREPROCESS"];
+v4 [label="EXTRACT_FEATURES"];
+v1 -> v4 [label="clean_positive"];
+
+v4 [label="EXTRACT_FEATURES"];
+v5 [label="CONSTRUCT_DATASET"];
+v4 -> v5;
+
+v4 [label="EXTRACT_FEATURES"];
+v5 [label="CONSTRUCT_DATASET"];
+v4 -> v5;
+
+v5 [label="CONSTRUCT_DATASET"];
+v6 [label="REMOVE_AUTOCORR"];
+v5 -> v6;
+
+v5 [label="CONSTRUCT_DATASET"];
+v6 [label="REMOVE_AUTOCORR"];
+v5 -> v6;
+
+v5 [label="CONSTRUCT_DATASET"];
+v6 [label="REMOVE_AUTOCORR"];
+v5 -> v6;
+
+v5 [label="CONSTRUCT_DATASET"];
+v14 [label="GENERATE_REPORT"];
+v5 -> v14;
+
+v6 [label="REMOVE_AUTOCORR"];
+v8 [label="TRAIN_TOPN"];
+v6 -> v8;
+
+v6 [label="REMOVE_AUTOCORR"];
+v8 [label="TRAIN_TOPN"];
+v6 -> v8;
+
+v6 [label="REMOVE_AUTOCORR"];
+v8 [label="TRAIN_TOPN"];
+v6 -> v8;
+
+v6 [label="REMOVE_AUTOCORR"];
+v14 [label="GENERATE_REPORT"];
+v6 -> v14;
+
+v6 [label="REMOVE_AUTOCORR"];
+v7 [shape=point];
+v6 -> v7;
+
+v8 [label="TRAIN_TOPN"];
+v14 [label="GENERATE_REPORT"];
+v8 -> v14;
+
+v8 [label="TRAIN_TOPN"];
+v13 [label="EXPLAIN"];
+v8 -> v13;
+
+v8 [label="TRAIN_TOPN"];
+v14 [label="GENERATE_REPORT"];
+v8 -> v14;
+
+v8 [label="TRAIN_TOPN"];
+v13 [label="EXPLAIN"];
+v8 -> v13;
+
+v8 [label="TRAIN_TOPN"];
+v14 [label="GENERATE_REPORT"];
+v8 -> v14;
+
+v8 [label="TRAIN_TOPN"];
+v14 [label="GENERATE_REPORT"];
+v8 -> v14;
+
+v8 [label="TRAIN_TOPN"];
+v13 [label="EXPLAIN"];
+v8 -> v13;
+
+v6 [label="REMOVE_AUTOCORR"];
+v9 [label="BORUTA"];
+v6 -> v9 [label="train"];
+
+v9 [label="BORUTA"];
+v11 [label="TRAIN_BORUTA"];
+v9 -> v11;
+
+v9 [label="BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v9 -> v14;
+
+v9 [label="BORUTA"];
+v10 [shape=point];
+v9 -> v10;
+
+v6 [label="REMOVE_AUTOCORR"];
+v11 [label="TRAIN_BORUTA"];
+v6 -> v11 [label="train"];
+
+v6 [label="REMOVE_AUTOCORR"];
+v11 [label="TRAIN_BORUTA"];
+v6 -> v11 [label="test"];
+
+v6 [label="REMOVE_AUTOCORR"];
+v11 [label="TRAIN_BORUTA"];
+v6 -> v11 [label="val"];
+
+v11 [label="TRAIN_BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v11 -> v14;
+
+v11 [label="TRAIN_BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v11 -> v14;
+
+v11 [label="TRAIN_BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v11 -> v14;
+
+v11 [label="TRAIN_BORUTA"];
+v12 [shape=point];
+v11 -> v12;
+
+v11 [label="TRAIN_BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v11 -> v14;
+
+v11 [label="TRAIN_BORUTA"];
+v14 [label="GENERATE_REPORT"];
+v11 -> v14;
+
+v6 [label="REMOVE_AUTOCORR"];
+v13 [label="EXPLAIN"];
+v6 -> v13 [label="test_csv"];
+
+v13 [label="EXPLAIN"];
+v14 [label="GENERATE_REPORT"];
+v13 -> v14;
+
+v13 [label="EXPLAIN"];
+v14 [label="GENERATE_REPORT"];
+v13 -> v14;
+
+v13 [label="EXPLAIN"];
+v14 [label="GENERATE_REPORT"];
+v13 -> v14;
+
+v8 [label="TRAIN_TOPN"];
+v14 [label="GENERATE_REPORT"];
+v8 -> v14 [label="best_model_name_topn"];
+
+v14 [label="GENERATE_REPORT"];
+v16 [shape=point];
+v14 -> v16;
+
+v14 [label="GENERATE_REPORT"];
+v15 [shape=point];
+v14 -> v15;
+
+}

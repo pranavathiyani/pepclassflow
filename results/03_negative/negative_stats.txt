@@ -1,0 +1,3 @@
+candidates_generated	6601
+after_mmseqs_cluster	6393
+similarity_threshold	0.4

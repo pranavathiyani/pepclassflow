@@ -1,0 +1,4 @@
+total_input	8993
+removed_invalid	431
+removed_duplicate	1961
+clean_sequences	6601

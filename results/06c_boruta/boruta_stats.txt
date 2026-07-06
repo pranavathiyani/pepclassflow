@@ -1,0 +1,6 @@
+input_features	445
+confirmed	117
+tentative	0
+rejected	328
+selected_for_training	117
+max_iter	100
