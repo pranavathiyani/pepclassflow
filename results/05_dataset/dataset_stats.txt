@@ -1,0 +1,7 @@
+total_balanced	12786
+train_size	8950
+test_size	2557
+val_size	1279
+n_features	450
+positive_count	6393
+negative_count	6393
